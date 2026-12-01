@@ -418,7 +418,7 @@ body.pop-open{overflow:hidden}
 
 
 /* 피부 클리닉 탭·가격 */
-.ptabs{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:var(--header);z-index:40}
+.ptabs{background:#fff;border-bottom:1px solid var(--line)}
 .ptabs .wrap{display:flex;gap:8px;justify-content:center;padding-top:12px;padding-bottom:12px}
 .ptabs a{text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 22px;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
 .ptabs a:hover,.ptabs a.on{background:var(--main);border-color:var(--main);color:#fff}

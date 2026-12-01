@@ -40,18 +40,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) closePop(); });
   }
 
-  // 페이지 안 탭: 보고 있는 칸 표시
-  var ptabs = document.querySelectorAll('.ptabs a');
-  if (ptabs.length && 'IntersectionObserver' in window) {
-    var targets = [].map.call(ptabs, function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
-    var mark = function () {
-      var y = window.scrollY + 200, cur = 0;
-      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top + window.scrollY <= y) cur = i; });
-      ptabs.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
-    };
-    window.addEventListener('scroll', mark, { passive: true }); mark();
-  }
-
   // 가격 분류 탭
   document.querySelectorAll('.ctabs').forEach(function (list) {
     var tabs = [].slice.call(list.querySelectorAll('[role="tab"]'));
