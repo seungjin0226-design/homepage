@@ -49,7 +49,8 @@ ul{margin:0;padding:0;list-style:none}
 .site-header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;backdrop-filter:blur(6px)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:var(--header)}
 .logo img{height:44px;width:auto}
-.gnb{display:flex;align-items:center;gap:36px;font-weight:500;font-size:16px}
+.gnb{display:flex;align-items:center;gap:26px;font-weight:500;font-size:16px}
+.gnb>li>a,.header-cta{white-space:nowrap}
 .gnb>li{position:relative}
 .gnb>li>a{display:block;text-decoration:none;color:var(--text);padding:26px 0}
 .gnb>li>a:hover,.gnb>li>a[aria-current="page"]{color:var(--main)}
@@ -438,7 +439,9 @@ footer .copy{color:#A89A8A;margin-top:6px}
 }
 
 @media (max-width:1024px){
-  .gnb{gap:22px;font-size:15px}
+  .gnb{gap:16px;font-size:15px}
+  .logo img{height:38px}
+  .header-cta{padding:10px 16px!important;font-size:14px!important}
   .cares,.methods{grid-template-columns:repeat(2,1fr)}
   .values,.gallery{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(3,1fr)}
