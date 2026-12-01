@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612012347">
-<script src="main.js?v=202612012347" defer></script>
+<link rel="stylesheet" href="style.css?v=202612012349">
+<script src="main.js?v=202612012349" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "@id": "https://janggok365brm.com/#clinic", "name": "장곡365바른몸한의원", "url": "https://janggok365brm.com/", "telephone": "+82-31-365-3685"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalWebPage", "url": "https://janggok365brm.com/care-skin.html", "name": "피부 클리닉 진료 안내", "about": {"@type": "MedicalTherapy", "name": "피부 클리닉"}, "publisher": {"@id": "https://janggok365brm.com/#clinic"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://janggok365brm.com/"}, {"@type": "ListItem", "position": 2, "name": "진료과목", "item": "https://janggok365brm.com/care-pain.html"}, {"@type": "ListItem", "position": 3, "name": "피부 클리닉", "item": "https://janggok365brm.com/care-skin.html"}]}</script>
@@ -186,9 +186,14 @@
 
 <div id="price" class="anchor"></div>
 <section class="sec white"><div class="wrap narrow">
-<div class="head reveal"><span class="label">PRICE</span><h2>시술 가격</h2></div>
+<div class="head reveal"><span class="label">PRICE</span><h2>시술 가격</h2><p>원내 사정에 따라 이벤트 가격이 변경되거나 조기 종료될 수 있습니다.</p></div>
 
-<div class="pbox reveal">
+<div class="ctabs" role="tablist" aria-label="시술 가격 분류">
+<button type="button" role="tab" id="t-onda" aria-controls="p-onda" aria-selected="true">온다 리프팅</button>
+<button type="button" role="tab" id="t-hair" aria-controls="p-hair" aria-selected="false" tabindex="-1">레이저 제모</button>
+</div>
+
+<div class="pbox" id="p-onda" role="tabpanel" aria-labelledby="t-onda">
 <div class="pbox-head"><h3>온다 리프팅</h3><span class="pbadge">런칭 이벤트 · 2026.12.31까지</span></div>
 <p class="pbox-sub">얼굴, 바디 모두 가능</p>
 <table class="ptable"><tbody>
@@ -199,7 +204,7 @@
 <a class="btn btn-main" href="https://booking.naver.com/booking/13/bizes/1511039" target="_blank" rel="noopener">온다 리프팅 예약하기</a>
 </div>
 
-<div class="pbox reveal">
+<div class="pbox" id="p-hair" role="tabpanel" aria-labelledby="t-hair">
 <div class="pbox-head"><h3>레이저 제모</h3><span class="pbadge pbadge-soon">준비 중</span></div>
 <p class="pbox-sub">아포지플러스(Apogee+) 제모</p>
 <div class="pgrid">

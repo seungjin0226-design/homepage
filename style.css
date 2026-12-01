@@ -443,6 +443,14 @@ body.pop-open{overflow:hidden}
 .pcard p{color:var(--sub)}
 @media (max-width:860px){.pbox{padding:24px 18px}.ptable th,.ptable td{padding:13px 12px;font-size:15px}.ptable td{font-size:16px}.ptabs a{padding:8px 16px;font-size:14px}}
 
+
+/* 가격 분류 탭 */
+.ctabs{display:flex;justify-content:center;gap:8px 36px;flex-wrap:wrap;margin:0 0 28px;border-bottom:1px solid var(--line)}
+.ctabs button{background:none;border:0;font:inherit;font-size:17px;font-weight:500;color:var(--sub);padding:12px 4px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;min-height:48px}
+.ctabs button:hover{color:var(--text)}
+.ctabs button[aria-selected="true"]{color:var(--main);font-weight:700;border-bottom-color:var(--main)}
+.pbox[hidden]{display:none}
+
 /* 하단 */
 footer{background:var(--dark);color:#DCD2C4;font-size:14px}
 footer .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:14px}

@@ -52,6 +52,28 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', mark, { passive: true }); mark();
   }
 
+  // 가격 분류 탭
+  document.querySelectorAll('.ctabs').forEach(function (list) {
+    var tabs = [].slice.call(list.querySelectorAll('[role="tab"]'));
+    var show = function (tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') show(tabs[(i + 1) % tabs.length], true);
+        if (e.key === 'ArrowLeft') show(tabs[(i - 1 + tabs.length) % tabs.length], true);
+      });
+    });
+    show(tabs[0]);
+  });
+
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('mobile-nav');
   if (btn && nav) {
