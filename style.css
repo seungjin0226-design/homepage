@@ -334,6 +334,8 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width:860px){.apo{grid-template-columns:1fr;gap:24px}.apo-visual{height:340px}.apo-visual .onda-word{font-size:72px}}
 
 
+.onda-word.wide{font-size:118px}
+@media (max-width:860px){.onda-word.wide{font-size:76px}}
 /* 온다 핸드피스 */
 .hps{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .hp{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:44px 40px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
@@ -433,7 +435,7 @@ body.pop-open{overflow:hidden}
 /* 피부 클리닉 탭·가격 */
 .ptabs{background:#fff;border-bottom:1px solid var(--line)}
 .ptabs .wrap{display:flex;gap:8px;justify-content:center;padding-top:12px;padding-bottom:12px}
-.ptabs a{text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 22px;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.ptabs a{white-space:nowrap;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 22px;font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
 .ptabs a:hover,.ptabs a.on{background:var(--main);border-color:var(--main);color:#fff}
 .anchor{position:relative;top:calc(-1 * (var(--header) + 70px))}
 .pbox{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:32px 30px;margin-bottom:24px}
@@ -455,6 +457,7 @@ body.pop-open{overflow:hidden}
 .pcard h4{font-size:18px;margin:0 0 6px}
 .pcard p{color:var(--sub)}
 @media (max-width:860px){.pbox{padding:24px 18px}.ptable th,.ptable td{padding:13px 12px;font-size:15px}.ptable td{font-size:16px}.ptabs a{padding:8px 16px;font-size:14px}}
+@media (max-width:480px){.ptabs .wrap{gap:6px}.ptabs a{padding:8px 12px;font-size:13.5px}}
 
 
 /* 가격 분류 탭 */
