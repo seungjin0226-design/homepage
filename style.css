@@ -367,7 +367,7 @@ body.pop-open{overflow:hidden}
 .pop-foot button:hover{background:var(--bg)}
 .pop-box[hidden]{display:none}
 .pop-hint{display:none}
-@media (min-width:761px){.pop-multi .pop-box{max-height:88vh}}
+@media (min-width:761px){.pop-box{width:min(420px,calc((92vh - 150px) * .707));flex:0 0 auto}.pop-multi .pop-list{flex-wrap:nowrap}}
 @media (max-width:760px){
 .pop{padding:16px 0;flex-direction:column}
 .pop-multi .pop-list{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:0 7vw;gap:12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
