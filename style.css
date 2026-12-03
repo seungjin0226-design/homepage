@@ -353,7 +353,8 @@ ul{margin:0;padding:0;list-style:none}
 .pop{position:fixed;inset:0;z-index:100;background:rgba(30,22,15,.55);display:flex;align-items:center;justify-content:center;padding:20px}
 .pop[hidden]{display:none}
 body.pop-open{overflow:hidden}
-.pop-box{position:relative;width:100%;max-width:420px;max-height:92vh;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.pop-list{display:flex;gap:18px;align-items:center;justify-content:center;max-width:100%}
+.pop-box{position:relative;width:420px;max-width:100%;flex:0 1 420px;max-height:92vh;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.3)}
 .pop-img{display:block;overflow:auto;flex:1 1 auto}
 .pop-img img{width:100%;height:auto;display:block}
 .pop-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
@@ -362,6 +363,18 @@ body.pop-open{overflow:hidden}
 .pop-foot button{background:#fff;border:0;padding:14px 10px;font:inherit;font-size:15px;color:var(--sub);cursor:pointer;min-height:48px}
 .pop-foot button+button{border-left:1px solid var(--line);color:var(--text);font-weight:700}
 .pop-foot button:hover{background:var(--bg)}
+.pop-box[hidden]{display:none}
+.pop-hint{display:none}
+@media (min-width:761px){.pop-multi .pop-box{max-height:88vh}}
+@media (max-width:760px){
+.pop{padding:16px 0;flex-direction:column}
+.pop-multi .pop-list{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:0 7vw;gap:12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.pop-multi .pop-list::-webkit-scrollbar{display:none}
+.pop-multi .pop-box{flex:0 0 86vw;width:86vw;scroll-snap-align:center;max-height:84vh}
+.pop-multi .pop-hint{display:block;margin:12px 0 0;color:#fff;font-size:14px;text-align:center}
+.pop-box{width:100%;margin:0 20px}
+.pop-multi .pop-box{margin:0}
+}
 
 
 /* 온다 이미지 추가 */
