@@ -466,6 +466,17 @@ body.pop-open{overflow:hidden}
 .pmulti tbody th .pfirst{display:block;width:max-content;margin-top:5px}
 .plp{display:block;font-size:12px;color:#B5A898;font-weight:400;line-height:1.3}
 .plp em{color:#C0392B;font-style:normal;font-weight:700;margin-left:4px}
+.launch{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 22px;margin:4px 0 28px}
+.launch-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.launch-head h4{font-size:19px;margin:0}
+.launch-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+.launch-col h5{font-size:17px;color:var(--main);margin:6px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--main)}
+.launch-sub{font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 2px!important}
+.lp-list{list-style:none;margin:0;padding:0}
+.lp-list li{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.lp-list li>span{line-height:1.4}
+.lp-list b{text-align:right;color:var(--main);font-size:16px;white-space:nowrap}
+@media (max-width:700px){.launch{padding:16px 14px}.launch-grid{grid-template-columns:1fr}.lp-list li{font-size:14px}.lp-list b{font-size:15px}}
 .pnote-list{font-size:14px;color:var(--sub);margin:16px 0 20px;padding-left:18px;line-height:1.7}
 @media (max-width:600px){.pmulti th,.pmulti td{padding:11px 6px;font-size:14px}.pmulti td{font-size:13.5px}.pmulti thead th{font-size:12px}.pmulti tbody th .pfirst{font-size:10.5px;padding:0 6px}.plp{font-size:10.5px}.pmulti .plp em{display:block;margin-left:0}}
 
