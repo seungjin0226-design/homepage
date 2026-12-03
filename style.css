@@ -451,6 +451,22 @@ body.pop-open{overflow:hidden}
 .ctabs button[aria-selected="true"]{color:var(--main);font-weight:700;border-bottom-color:var(--main)}
 .pbox[hidden]{display:none}
 
+/* 레이저 제모 가격표 */
+.ctabs-sub{justify-content:flex-start;gap:4px 24px;margin:4px 0 18px}
+.ctabs-sub button{font-size:16px;min-height:44px}
+.hpanel[hidden]{display:none}
+.ptable-wrap{overflow-x:auto;border-radius:14px}
+.pmulti thead th{background:#FBF6EE;font-size:14px;font-weight:700;color:var(--sub);text-align:right;white-space:nowrap}
+.pmulti thead th:first-child{text-align:left}
+.pmulti tbody th{font-weight:500;line-height:1.45}
+.pmulti td{font-size:16px}
+.pmulti td.pna{color:#C9BFB2;font-weight:400}
+.pmulti .pgrp th{background:#F4EDE2;color:var(--main);font-weight:700;font-size:14px;padding-top:10px;padding-bottom:10px}
+.pfirst{display:inline-block;font-size:12px;line-height:1.6;font-weight:700;color:#fff;background:var(--gold);border-radius:999px;padding:1px 9px;white-space:nowrap;overflow:visible}
+.pmulti tbody th .pfirst{display:block;width:max-content;margin-top:5px}
+.pnote-list{font-size:14px;color:var(--sub);margin:16px 0 20px;padding-left:18px;line-height:1.7}
+@media (max-width:600px){.pmulti th,.pmulti td{padding:11px 6px;font-size:14px}.pmulti td{font-size:13.5px}.pmulti thead th{font-size:12px}.pmulti tbody th .pfirst{font-size:10.5px;padding:0 6px}}
+
 /* 하단 */
 footer{background:var(--dark);color:#DCD2C4;font-size:14px}
 footer .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:14px}
