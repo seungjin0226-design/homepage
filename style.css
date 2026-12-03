@@ -591,3 +591,4 @@ footer .copy{color:#A89A8A;margin-top:6px}
   .mobile-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:#fff;border-top:1px solid var(--line);z-index:60}
   .mobile-bar .btn{padding:13px 10px}
 }
+@media (max-width:480px){.ctabs{gap:4px 18px}.ctabs button{font-size:16px}}
