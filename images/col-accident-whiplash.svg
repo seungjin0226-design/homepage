@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" font-family="'Noto Sans KR',sans-serif">
+<title>추돌 순간 목이 뒤로 젖혀졌다가 앞으로 꺾이는 편타성 손상 설명 그림</title>
+<rect width="720" height="450" rx="24" fill="#FAF6EF"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A6235"/></marker>
+<marker id="ah2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A97D4C"/></marker>
+</defs>
+<!-- 단계 1 -->
+<g transform="translate(40,60)">
+<text x="100" y="0" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2721">① 추돌 직후</text>
+<text x="100" y="26" text-anchor="middle" font-size="14" fill="#5E554C">몸이 먼저 앞으로 밀림</text>
+<!-- 좌석 -->
+<path d="M150 300 L150 150 Q150 128 170 128 L178 128 L178 300 Z" fill="#EADFCF"/>
+<rect x="60" y="292" width="122" height="22" rx="8" fill="#EADFCF"/>
+<!-- 몸 -->
+<path d="M140 290 L140 175" stroke="#8A6235" stroke-width="16" stroke-linecap="round"/>
+<path d="M140 290 L80 290 L80 330" stroke="#8A6235" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M138 185 L98 235 L70 225" stroke="#8A6235" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<!-- 목 · 머리 -->
+<path d="M140 175 L150 140" stroke="#8A6235" stroke-width="10" stroke-linecap="round"/>
+<circle cx="156" cy="112" r="28" fill="#fff" stroke="#8A6235" stroke-width="5"/>
+<path d="M232 210 L196 210" stroke="#A97D4C" stroke-width="4" marker-end="url(#ah2)"/>
+<text x="214" y="240" text-anchor="middle" font-size="13" fill="#A97D4C">뒤에서</text><text x="214" y="257" text-anchor="middle" font-size="13" fill="#A97D4C">충격</text>
+</g>
+<!-- 단계 2 -->
+<g transform="translate(260,60)">
+<text x="100" y="0" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2721">② 뒤로 젖혀짐</text>
+<text x="100" y="26" text-anchor="middle" font-size="14" fill="#5E554C">머리가 늦게 따라오며 신전</text>
+<path d="M150 300 L150 150 Q150 128 170 128 L178 128 L178 300 Z" fill="#EADFCF"/>
+<rect x="60" y="292" width="122" height="22" rx="8" fill="#EADFCF"/>
+<path d="M140 290 L140 175" stroke="#8A6235" stroke-width="16" stroke-linecap="round"/>
+<path d="M140 290 L80 290 L80 330" stroke="#8A6235" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M138 185 L98 235 L70 225" stroke="#8A6235" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="156" cy="112" r="28" fill="none" stroke="#C9B79E" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M140 175 L170 150" stroke="#8A6235" stroke-width="10" stroke-linecap="round"/>
+<circle cx="190" cy="128" r="28" fill="#fff" stroke="#8A6235" stroke-width="5"/>
+<path d="M120 92 Q160 58 204 84" stroke="#8A6235" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+</g>
+<!-- 단계 3 -->
+<g transform="translate(480,60)">
+<text x="100" y="0" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2721">③ 앞으로 꺾임</text>
+<text x="100" y="26" text-anchor="middle" font-size="14" fill="#5E554C">반동으로 다시 굴곡</text>
+<path d="M150 300 L150 150 Q150 128 170 128 L178 128 L178 300 Z" fill="#EADFCF"/>
+<rect x="60" y="292" width="122" height="22" rx="8" fill="#EADFCF"/>
+<path d="M140 290 L140 175" stroke="#8A6235" stroke-width="16" stroke-linecap="round"/>
+<path d="M140 290 L80 290 L80 330" stroke="#8A6235" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M138 185 L98 235 L70 225" stroke="#8A6235" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="156" cy="112" r="28" fill="none" stroke="#C9B79E" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M140 175 L118 150" stroke="#8A6235" stroke-width="10" stroke-linecap="round"/>
+<circle cx="100" cy="132" r="28" fill="#fff" stroke="#8A6235" stroke-width="5"/>
+<path d="M180 80 Q130 56 84 88" stroke="#8A6235" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+</g>
+<text x="360" y="425" text-anchor="middle" font-size="14" fill="#5E554C">짧은 순간 목이 채찍처럼 앞뒤로 움직이며 근육·인대에 부담이 생길 수 있습니다 (이해를 돕기 위한 그림)</text>
+</svg>

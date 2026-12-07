@@ -592,3 +592,6 @@ footer .copy{color:#A89A8A;margin-top:6px}
   .mobile-bar .btn{padding:13px 10px}
 }
 @media (max-width:480px){.ctabs{gap:4px 18px}.ctabs button{font-size:16px}}
+
+.col-treat-4 ul{grid-template-columns:repeat(4,1fr)}
+@media (max-width:860px){.col-treat-4 ul{grid-template-columns:repeat(2,1fr)}}
