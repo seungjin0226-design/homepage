@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" font-family="'Noto Sans KR',sans-serif">
+<title>정상 경추 추간판과 뒤쪽으로 돌출되어 신경근을 누르는 목디스크를 비교한 그림</title>
+<rect width="720" height="450" rx="24" fill="#FAF6EF"/>
+<!-- 왼쪽: 정상 -->
+<g transform="translate(60,70)">
+<text x="120" y="0" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2721">정상 추간판</text>
+<text x="120" y="26" text-anchor="middle" font-size="14" fill="#5E554C">뼈 사이에서 쿠션 역할</text>
+<rect x="40" y="55" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<rect x="46" y="131" width="128" height="26" rx="12" fill="#A97D4C"/>
+<rect x="40" y="163" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<rect x="46" y="239" width="128" height="26" rx="12" fill="#A97D4C"/>
+<rect x="40" y="271" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<path d="M210 40 C206 120 206 260 210 335" stroke="#8A6235" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="222" y="200" font-size="13" fill="#5E554C">신경</text>
+<text x="-14" y="98" font-size="13" fill="#5E554C" text-anchor="middle">뼈</text>
+<text x="-14" y="149" font-size="13" fill="#5E554C" text-anchor="middle">디스크</text>
+</g>
+<!-- 가운데 화살표 -->
+<path d="M335 220 L385 220" stroke="#C9B79E" stroke-width="4" stroke-linecap="round"/>
+<path d="M378 210 L392 220 L378 230" stroke="#C9B79E" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- 오른쪽: 목디스크 -->
+<g transform="translate(420,70)">
+<text x="120" y="0" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2721">목디스크</text>
+<text x="120" y="26" text-anchor="middle" font-size="14" fill="#5E554C">디스크가 뒤로 밀려 신경을 누름</text>
+<rect x="40" y="55" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<path d="M52 131 L168 131 Q182 131 190 138 Q206 144 204 151 Q200 158 182 157 L52 157 Q40 157 40 144 Q40 131 52 131 Z" fill="#A97D4C"/>
+<rect x="40" y="163" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<rect x="46" y="239" width="128" height="26" rx="12" fill="#A97D4C"/>
+<rect x="40" y="271" width="140" height="70" rx="14" fill="#EADFCF" stroke="#C9B79E" stroke-width="2"/>
+<path d="M210 40 C208 100 212 130 222 144 C212 160 206 260 210 335" stroke="#8A6235" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="212" cy="144" r="22" fill="none" stroke="#C0563B" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="242" y="140" font-size="13" fill="#C0563B">압박</text>
+<path d="M226 180 Q260 230 250 300" stroke="#C0563B" stroke-width="2.5" fill="none" stroke-dasharray="4 5"/>
+<text x="258" y="250" font-size="13" fill="#C0563B">팔·손</text>
+<text x="258" y="267" font-size="13" fill="#C0563B">저림</text>
+</g>
+<text x="360" y="432" text-anchor="middle" font-size="14" fill="#5E554C">목뼈를 옆에서 본 모습 (이해를 돕기 위한 그림)</text>
+</svg>
